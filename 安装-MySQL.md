@@ -23,4 +23,32 @@ useradd -g mysql mysql
 
 # 将存储文件的用户和用户组设置为新建的mysql
 chown -R mysql:mysql /usr/local/mysql
+
+# 创建配置文件
+vim /etc/my.cnf
+然后将如下内容复制到 /etc/my.cnf 并保存
+[mysqld]
+bind-address=0.0.0.0
+port=3306
+user=mysql
+basedir=/usr/local/mysql
+datadir=/usr/local/mysql/data
+socket=/tmp/mysql.sock
+log-error=/usr/local/mysql/data/mysql.err
+pid-file=/usr/local/mysql/data/mysql.pid
+#character config
+character_set_server=utf8mb4
+symbolic-links=0
+explicit_defaults_for_timestamp=true
+
+# 初始化 mysql
+cd /usr/local/mysql/bin/
+./mysqld --defaults-file=/etc/my.cnf --basedir=/usr/local/mysql/ --datadir=/usr/local/mysql/data/ --user=mysql --initialize
+
+# 将mysql添加为服务
+cp /usr/local/mysql/support-files/mysql.server /etc/init.d/mysql
+cp /usr/local/mysql/bin/mysql /bin/mysql
+
+# 启动 mysql 服务
+service mysql start
 ```
