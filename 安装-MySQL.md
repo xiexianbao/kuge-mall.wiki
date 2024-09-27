@@ -8,26 +8,40 @@
 ### 开始安装
 下载完成之后将下载好的文件上传到服务器
 ![image](https://github.com/user-attachments/assets/35c2f91a-bdce-42c7-a4a6-0049a8d5b8e3)
+
+
+将安装包移动到 /usr/local 目录下
 ```shell
-# 将安装包移动到 /usr/local 目录下
 mv /mysql-5.7.42-linux-glibc2.12-x86_64.tar.gz /usr/local
+```
 
-# 将软件包解压
+将软件包解压
+```shell
 tar -zxvf mysql-5.7.42-linux-glibc2.12-x86_64.tar.gz mysql
+```
 
-# 创建数据存储文件
+创建数据存储文件
+```shell
 mkdir /usr/local/mysql/data
+```
 
-# 创建mysql用户组和用户（初始化mysql用到）
+创建mysql用户组和用户（初始化mysql用到）
+```shell
 groupadd mysql
 useradd -g mysql mysql
+```
 
-# 将存储文件的用户和用户组设置为新建的mysql
+将存储文件的用户和用户组设置为新建的mysql
+```shell
 chown -R mysql:mysql /usr/local/mysql
+```
 
-# 创建配置文件
+创建配置文件
+```shell
 vim /etc/my.cnf
+```
 然后将如下内容复制到 /etc/my.cnf 并保存
+```shell
 [mysqld]
 bind-address=0.0.0.0
 port=3306
@@ -41,15 +55,21 @@ pid-file=/usr/local/mysql/data/mysql.pid
 character_set_server=utf8mb4
 symbolic-links=0
 explicit_defaults_for_timestamp=true
+```
 
-# 初始化 mysql
+初始化 mysql
+```shell
 cd /usr/local/mysql/bin/
 ./mysqld --defaults-file=/etc/my.cnf --basedir=/usr/local/mysql/ --datadir=/usr/local/mysql/data/ --user=mysql --initialize
+```
 
-# 将mysql添加为服务
+将mysql添加为服务
+```shell
 cp /usr/local/mysql/support-files/mysql.server /etc/init.d/mysql
 cp /usr/local/mysql/bin/mysql /bin/mysql
+```
 
-# 启动 mysql 服务
+启动 mysql 服务
+```shell
 service mysql start
 ```
