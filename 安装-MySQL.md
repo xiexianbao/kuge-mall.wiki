@@ -6,3 +6,7 @@
 ![image](https://github.com/user-attachments/assets/43b4cea9-6a11-4841-bb6e-3ddd59060269)
 
 下载完成之后将下载好的文件上传到服务器
+![image](https://github.com/user-attachments/assets/35c2f91a-bdce-42c7-a4a6-0049a8d5b8e3)
+```shell
+mv /mysql-5.7.42-linux-glibc2.12-x86_64.tar.gz /usr/local
+```
