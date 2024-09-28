@@ -20,6 +20,7 @@ ls /
 mv /mysql-5.7.42-linux-glibc2.12-x86_64.tar.gz /usr/local
 ```
 
+
 将软件包解压
 ```shell
 tar -zxvf mysql-5.7.42-linux-glibc2.12-x86_64.tar.gz mysql
@@ -36,10 +37,12 @@ groupadd mysql
 useradd -g mysql mysql
 ```
 
+
 将存储文件的用户和用户组设置为新建的mysql
 ```shell
 chown -R mysql:mysql /usr/local/mysql
 ```
+
 
 创建配置文件 /etc/my.cnf
 ```shell
