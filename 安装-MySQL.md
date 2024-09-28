@@ -113,7 +113,7 @@ FLUSH PRIVILEGES;
 ## 问题汇总
 无法远程登录
 
-如果使用Navicat、SQLyog无法连接数据库，可尝试以下方式：
+如果使用Navicat、SQLyog无法连接数据库，可尝试以下方式解决：
 
 1. 开启防火墙3306端口
 ```shell
