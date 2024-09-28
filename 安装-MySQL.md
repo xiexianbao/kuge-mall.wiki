@@ -90,14 +90,12 @@ service mysql status
 ```
 ***
 
-查看 mysql 初始密码
+查看 mysql 初始密码，并使用初始密码登录
 ```shell
 cat /usr/local/mysql/data/mysql.err
 ```
 ![image](https://github.com/user-attachments/assets/a275e96d-124d-4085-a0b8-5eb821cd39ea)
 
-通过初始密码进行登录
-![image](https://github.com/user-attachments/assets/59800df2-0a82-4ef5-89fc-dc50697a846b)
 
 通过初始密码进行登录，登录之后修改密码为 root
 ```shell
