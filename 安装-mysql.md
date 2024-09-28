@@ -43,7 +43,7 @@ useradd -g mysql mysql
 ```
 
 
-将存储文件的用户和用户组设置为新建的mysql
+将存储文件（/usr/local/mysql/data）的用户和用户组设置为新建的 mysql
 ```shell
 chown -R mysql:mysql /usr/local/mysql
 ```
