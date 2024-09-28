@@ -1,4 +1,4 @@
-## 下载MySQL
+## 下载 mysql
 * [官网下载](https://downloads.mysql.com/archives/community)
 <!--
 ![image](https://github.com/user-attachments/assets/e16f91ba-5b10-461a-9e60-4e065207cab2)
@@ -72,11 +72,14 @@ explicit_defaults_for_timestamp=true
 
 初始化 mysql
 ```shell
+# 进入 mysql 的二进制文件目录
 cd /usr/local/mysql/bin/
+
+# 使用 mysqld 初始化
 ./mysqld --defaults-file=/etc/my.cnf --basedir=/usr/local/mysql/ --datadir=/usr/local/mysql/data/ --user=mysql --initialize
 ```
 
-将mysql添加为服务
+将 mysql 添加为服务
 ```shell
 cp /usr/local/mysql/support-files/mysql.server /etc/init.d/mysql
 cp /usr/local/mysql/bin/mysql /bin/mysql
@@ -85,7 +88,9 @@ cp /usr/local/mysql/bin/mysql /bin/mysql
 启动 mysql 服务
 ```shell
 service mysql start
+# Starting MySQL SUCCESS!
 ```
+Starting MySQL SUCCESS!
 
 查看服务状态
 ```shell
@@ -113,7 +118,7 @@ FLUSH PRIVILEGES;
 ## 问题汇总
 无法远程登录
 
-如果使用Navicat、SQLyog无法连接数据库，可尝试以下方式解决：
+如果使用 Navicat、SQLyog 无法连接数据库，可尝试以下方式解决：
 
 1. 开启防火墙3306端口
 ```shell
