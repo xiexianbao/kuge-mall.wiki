@@ -90,7 +90,6 @@ cp /usr/local/mysql/bin/mysql /bin/mysql
 service mysql start
 # Starting MySQL SUCCESS!
 ```
-Starting MySQL SUCCESS!
 
 查看服务状态
 ```shell
