@@ -34,7 +34,7 @@ cd /usr/local
 # 开始解压
 tar -zxvf mysql-5.7.42-linux-glibc2.12-x86_64.tar.gz
 
-# 将解压好的软件包重名为 mysql
+# 将解压出来的文件重名为 mysql
 mv mysql-5.7.42-linux-glibc2.12-x86_64 mysql
 ```
 
