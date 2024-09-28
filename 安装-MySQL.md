@@ -6,7 +6,7 @@
 ![image](https://github.com/user-attachments/assets/43b4cea9-6a11-4841-bb6e-3ddd59060269)
 
 ### 开始安装
-下载完成之后将下载好的文件上传到服务器
+下载完成后将压缩包上传到服务器根目录
 ![image](https://github.com/user-attachments/assets/35c2f91a-bdce-42c7-a4a6-0049a8d5b8e3)
 ```shell
 ls /
