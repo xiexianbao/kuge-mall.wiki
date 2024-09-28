@@ -52,7 +52,7 @@ chown -R mysql:mysql /usr/local/mysql
 ```shell
 vim /etc/my.cnf
 ```
-##### 然后将如下内容复制到 /etc/my.cnf 并保存
+然后将如下内容复制到 /etc/my.cnf 并保存
 ```shell
 [mysqld]
 bind-address=0.0.0.0
@@ -69,7 +69,7 @@ symbolic-links=0
 explicit_defaults_for_timestamp=true
 ```
 
-##### 初始化 mysql
+初始化 mysql
 ```shell
 # 进入 mysql 的二进制文件目录
 cd /usr/local/mysql/bin/
@@ -78,13 +78,13 @@ cd /usr/local/mysql/bin/
 ./mysqld --defaults-file=/etc/my.cnf --basedir=/usr/local/mysql/ --datadir=/usr/local/mysql/data/ --user=mysql --initialize
 ```
 
-##### 将 mysql 添加为服务
+将 mysql 添加为服务
 ```shell
 cp /usr/local/mysql/support-files/mysql.server /etc/init.d/mysql
 cp /usr/local/mysql/bin/mysql /bin/mysql
 ```
 
-##### 启动 mysql 服务
+启动 mysql 服务
 ```shell
 service mysql start
 # Starting MySQL SUCCESS!
