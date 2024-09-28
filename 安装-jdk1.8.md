@@ -9,5 +9,6 @@
 
 ```shell
 ls /
+
 # jdk-8u151-linux-x64.tar.gz  bin  boot  dev  etc  home  lib  lib64  media  mnt  opt ...
 ```
