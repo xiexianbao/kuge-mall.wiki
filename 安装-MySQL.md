@@ -95,3 +95,27 @@ service mysql status
 cat /usr/local/mysql/data/mysql.err
 ```
 ![image](https://github.com/user-attachments/assets/a275e96d-124d-4085-a0b8-5eb821cd39ea)
+
+通过初始密码进行登录
+![image](https://github.com/user-attachments/assets/59800df2-0a82-4ef5-89fc-dc50697a846b)
+
+通过初始密码进行登录，登录之后修改密码为 root
+```shell
+ALTER USER 'root'@'localhost' IDENTIFIED BY 'root';
+FLUSH PRIVILEGES;
+```
+设置完成后通过新设置的密码进行登录
+
+tips：数据库数据库失败
+如果连接数据库失败，可以尝试一下两种方式，一种是查看服务器端口3306是否开启，如果没开启则开启重试，一种是修改root用户的host属性
+
+* 
+```shell
+firewall-cmd --zone=public --add-port=3306/tcp --permanent
+```
+* 
+```shell
+use mysql
+update user set host = '%' where user = 'root';
+FLUSH PRIVILEGES;
+```
