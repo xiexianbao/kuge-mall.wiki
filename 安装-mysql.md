@@ -125,7 +125,7 @@ firewall-cmd --zone=public --add-port=3306/tcp --permanent
 ```
 2. 修改 root 用户的 host 属性
 ```shell
-use mysql
+use mysql;
 update user set host = '%' where user = 'root';
 FLUSH PRIVILEGES;
 ```
