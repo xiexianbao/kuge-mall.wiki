@@ -86,15 +86,18 @@ cp /usr/local/mysql/bin/mysql /bin/mysql
 
 启动 mysql 服务
 ```shell
-service mysql start
-# Starting MySQL SUCCESS!
+systemctl start mysql
 ```
 
 查看服务状态
 ```shell
-service mysql status
+systemctl status mysql
 
-# SUCCESS! MySQL running (1836)
+# mysql.service - LSB: start and stop MySQL
+#   Loaded: loaded (/etc/rc.d/init.d/mysql; bad; vendor preset: disabled)
+#   Active: active (running) since 六 2024-09-28 17:17:36 CST; 4min 32s ago
+#     Docs: man:systemd-sysv-generator(8)
+#  Process: 4796 ExecStart=/etc/rc.d/init.d/mysql start (code=exited, status=0/SUCCESS)
 ```
 ***
 
