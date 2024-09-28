@@ -110,8 +110,8 @@ FLUSH PRIVILEGES;
 ```
 设置完成后通过新设置的密码进行登录
 
-tips：无法远程连接
-如果连接数据库失败，可以尝试一下两种方式，一种是查看服务器端口3306是否开启，如果没开启则开启重试，一种是修改root用户的host属性
+# 问题汇总
+1. 无法远程登录
 
 开启防火墙3306端口
 ```shell
@@ -123,3 +123,4 @@ use mysql
 update user set host = '%' where user = 'root';
 FLUSH PRIVILEGES;
 ```
+修改完成之后重新远程连接
