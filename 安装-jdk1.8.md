@@ -28,3 +28,27 @@ tar -zxvf jdk-8u151-linux-x64.tar.gz
 # 将解压出来的文件重名为 jdk
 mv jdk-8u151-linux-x64 jdk
 ```
+
+配置环境变量
+```shell
+# 编辑 /etc/profile 文件
+vim /etc/profile
+```
+将下面内容追加到 /etc/profile 文件末尾
+```shell
+export JAVA_HOEM=/usr/local/jdk/bin
+export CLASSPATH=.:$JAVA_HOME/lib/dt.jar:$JAVA_HOME/lib/tools.jar:$JAVA_HOME/jre/lib/rt.jar
+export PATH=$JAVA_HOME/bin:$PATH
+```
+
+重载 /etc/profile 文件，使新增的环境变量生效
+```shell
+source /etc/profile
+```
+
+验证是否安装成功
+```shell
+java -version
+
+# 展示版本信息代表成功
+```
