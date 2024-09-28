@@ -36,7 +36,7 @@ tar -zxvf mysql-5.7.42-linux-glibc2.12-x86_64.tar.gz mysql
 mkdir /usr/local/mysql/data
 ```
 
-创建mysql用户组和用户（初始化mysql用到）
+创建 mysql 用户和用户组（初始化数据库时用）
 ```shell
 groupadd mysql
 useradd -g mysql mysql
