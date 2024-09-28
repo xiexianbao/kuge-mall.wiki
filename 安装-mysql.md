@@ -122,9 +122,13 @@ FLUSH PRIVILEGES;
 
 如果使用 Navicat、SQLyog 无法连接数据库，可尝试以下方式解决：
 
-1. 开启防火墙3306端口
+1. 开放防火墙3306端口
 ```shell
+# 开放3306端口
 firewall-cmd --zone=public --add-port=3306/tcp --permanent
+
+# 重启防火墙
+firewall-cmd --reload
 ```
 2. 修改 root 用户的 host 属性
 ```shell
