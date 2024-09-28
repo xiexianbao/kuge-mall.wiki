@@ -28,7 +28,8 @@ mv /mysql-5.7.42-linux-glibc2.12-x86_64.tar.gz /usr/local
 
 将软件包解压
 ```shell
-tar -zxvf mysql-5.7.42-linux-glibc2.12-x86_64.tar.gz mysql
+tar -zxvf mysql-5.7.42-linux-glibc2.12-x86_64.tar.gz
+mv mysql-5.7.42-linux-glibc2.12-x86_64 mysql
 ```
 
 创建数据存储文件
