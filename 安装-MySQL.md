@@ -97,6 +97,7 @@ service mysql status
 
 查看 mysql 初始密码，并使用初始密码登录
 ```shell
+# 查看初始密码
 cat /usr/local/mysql/data/mysql.err
 ```
 ![image](https://github.com/user-attachments/assets/a275e96d-124d-4085-a0b8-5eb821cd39ea)
