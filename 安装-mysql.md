@@ -26,7 +26,7 @@ mv /mysql-5.7.42-linux-glibc2.12-x86_64.tar.gz /usr/local
 ```
 
 
-将软件包解压
+将安装包解压
 ```shell
 # 进入 /usr/local
 cd /usr/local
