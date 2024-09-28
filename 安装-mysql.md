@@ -54,7 +54,7 @@ chown -R mysql:mysql /usr/local/mysql
 ```shell
 vim /etc/my.cnf
 ```
-然后将如下内容复制到配置文件 /etc/my.cnf 并保存
+然后将如下内容复制到配置文件 /etc/my.cnf 进行保存
 ```shell
 [mysqld]
 bind-address=0.0.0.0
