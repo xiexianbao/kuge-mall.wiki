@@ -104,7 +104,7 @@ systemctl status mysql
 
 启动 mysql 服务之后，少不了需要登录或远程连接据库，这都是需要登录密码的，所以我们弄到这个密码。首先 mysql 在 /usr/local/mysql/data/mysql.err 文件中提供了 root 用户的初始密码，我们可以先通过这个初始密码登录数据库，然后将通过 sql 将密码修改为自己需要的，这样就搞定了
 
-查看 mysql 初始密码，并使用初始密码登录
+先后查看 mysql 初始密码
 ```shell
 # 使用 cat 命令查看
 cat /usr/local/mysql/data/mysql.err
