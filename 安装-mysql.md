@@ -100,7 +100,7 @@ systemctl status mysql
 #  Process: 4796 ExecStart=/etc/rc.d/init.d/mysql start (code=exited, status=0/SUCCESS)
 ```
 
-### 设置自定义密码
+### 设置密码
 
 启动 mysql 服务之后，少不了需要登录或远程连接据库，这都是需要登录密码的，所以我们弄到这个密码。首先 mysql 在 /usr/local/mysql/data/mysql.err 文件中提供了 root 用户的初始密码，我们可以先通过这个初始密码登录数据库，然后将通过 sql 将密码修改为自己需要的，这样就搞定了
 
