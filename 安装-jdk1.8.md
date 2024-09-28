@@ -26,7 +26,7 @@ cd /usr/local
 tar -zxvf jdk-8u151-linux-x64.tar.gz
 
 # 将解压出来的文件重名为 jdk
-mv jdk-8u151-linux-x64 jdk
+mv jdk1.8.0_151 jdk
 ```
 
 配置环境变量
