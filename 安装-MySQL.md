@@ -112,15 +112,18 @@ FLUSH PRIVILEGES;
 
 ## 问题汇总
 无法远程登录
-如果使用Navicat、SQLyog无法连接数据库，可尝试以下方式
-开启防火墙3306端口
+
+如果使用Navicat、SQLyog无法连接数据库，可尝试以下方式：
+
+1. 开启防火墙3306端口
 ```shell
 firewall-cmd --zone=public --add-port=3306/tcp --permanent
 ```
-修改 root 用户的 host 属性
+2. 修改 root 用户的 host 属性
 ```shell
 use mysql
 update user set host = '%' where user = 'root';
 FLUSH PRIVILEGES;
 ```
-修改完成之后重新远程连接
+
+设置完成后重新连接
