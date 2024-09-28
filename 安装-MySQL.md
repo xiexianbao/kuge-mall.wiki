@@ -40,7 +40,7 @@ useradd -g mysql mysql
 chown -R mysql:mysql /usr/local/mysql
 ```
 
-创建配置文件
+创建配置文件 /etc/my.cnf
 ```shell
 vim /etc/my.cnf
 ```
