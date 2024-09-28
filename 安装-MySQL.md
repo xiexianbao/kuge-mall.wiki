@@ -77,3 +77,10 @@ cp /usr/local/mysql/bin/mysql /bin/mysql
 ```shell
 service mysql start
 ```
+
+查看服务状态
+```shell
+service mysql status
+
+# SUCCESS! MySQL running (1836)
+```
