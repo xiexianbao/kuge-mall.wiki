@@ -16,3 +16,15 @@ ls /
 ```shell
 mv /jdk-8u151-linux-x64.tar.gz /usr/local
 ```
+
+将安装包解压
+```shell
+# 进入 /usr/local
+cd /usr/local
+
+# 开始解压
+tar -zxvf jdk-8u151-linux-x64.tar.gz
+
+# 将解压出来的文件重名为 jdk
+mv jdk-8u151-linux-x64 jdk
+```
