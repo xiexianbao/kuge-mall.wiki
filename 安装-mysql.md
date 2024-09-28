@@ -132,8 +132,8 @@ firewall-cmd --reload
 ```
 2. 修改 root 用户的 host 属性
 ```shell
-use mysql;
-update user set host = '%' where user = 'root';
+USE mysql;
+UPDATE user set host = '%' where user = 'root';
 FLUSH PRIVILEGES;
 ```
 
