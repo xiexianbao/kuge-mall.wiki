@@ -36,7 +36,7 @@ vim /etc/profile
 ```
 将下面内容追加到 /etc/profile 文件末尾
 ```shell
-export JAVA_HOEM=/usr/local/jdk/bin
+export JAVA_HOME=/usr/local/jdk
 export CLASSPATH=.:$JAVA_HOME/lib/dt.jar:$JAVA_HOME/lib/tools.jar:$JAVA_HOME/jre/lib/rt.jar
 export PATH=$JAVA_HOME/bin:$PATH
 ```
@@ -51,4 +51,7 @@ source /etc/profile
 java -version
 
 # 展示版本信息代表成功
+# java version "1.8.0_151"
+# Java(TM) SE Runtime Environment (build 1.8.0_151-b12)
+# Java HotSpot(TM) 64-Bit Server VM (build 25.151-b12, mixed mode)
 ```
