@@ -1,4 +1,4 @@
-### 下载MySQL
+## 下载MySQL
 * [官网下载](https://downloads.mysql.com/archives/community)
 <!--
 ![image](https://github.com/user-attachments/assets/e16f91ba-5b10-461a-9e60-4e065207cab2)
@@ -10,7 +10,7 @@
 ![image](https://github.com/user-attachments/assets/43b4cea9-6a11-4841-bb6e-3ddd59060269)
 -->
 
-### 开始安装
+## 开始安装
 
 下载完成后将安装包上传到服务器根目录
 
@@ -110,9 +110,9 @@ FLUSH PRIVILEGES;
 ```
 设置完成后通过新设置的密码进行登录
 
-# 问题汇总
-1. 无法远程登录
-
+## 问题汇总
+无法远程登录
+如果使用Navicat、SQLyog无法连接数据库，可尝试以下方式
 开启防火墙3306端口
 ```shell
 firewall-cmd --zone=public --add-port=3306/tcp --permanent
