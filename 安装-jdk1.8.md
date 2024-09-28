@@ -1,4 +1,13 @@
-### 下载 jdk
+### 下载 jdk 1.8
 * [官网下载](https://www.oracle.com/java/technologies/javase/javase8-archive-downloads.html)
 ![image](https://github.com/user-attachments/assets/ecb69d3f-57e7-405e-a2f6-b50eadcac97d)
 * [华为云下载](https://repo.huaweicloud.com/java/jdk)  版本：8u151-b12
+
+### 开始安装
+
+将下载的安装包上传到服务器根目录
+
+```shell
+ls /
+# jdk-8u151-linux-x64.tar.gz  bin  boot  dev  etc  home  lib  lib64  media  mnt  opt ...
+```
