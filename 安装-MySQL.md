@@ -106,14 +106,14 @@ FLUSH PRIVILEGES;
 ```
 设置完成后通过新设置的密码进行登录
 
-tips：数据库数据库失败
+tips：无法远程连接
 如果连接数据库失败，可以尝试一下两种方式，一种是查看服务器端口3306是否开启，如果没开启则开启重试，一种是修改root用户的host属性
 
-* 
+开启防火墙3306端口
 ```shell
 firewall-cmd --zone=public --add-port=3306/tcp --permanent
 ```
-* 
+修改 root 用户的 host 属性
 ```shell
 use mysql
 update user set host = '%' where user = 'root';
