@@ -10,7 +10,7 @@
 下载完成后将安装包上传到服务器根目录
 ```shell
 ls /
-mysql-5.7.42-linux-glibc2.12-x86_64.tar.gz bin  boot  dev  etc  home  lib  lib64  media  mnt ...
+# mysql-5.7.42-linux-glibc2.12-x86_64.tar.gz bin  boot  dev  etc  home  lib  lib64  media  mnt ...
 ```
 
 
