@@ -12,7 +12,7 @@
 
 ## 开始安装
 
-下载完成后将安装包上传到服务器根目录
+### 下载完成后将安装包上传到服务器根目录
 
 ```shell
 ls /
@@ -20,18 +20,18 @@ ls /
 ```
 
 
-将安装包移动到 /usr/local 目录下
+### 将安装包移动到 /usr/local 目录下
 ```shell
 mv /mysql-5.7.42-linux-glibc2.12-x86_64.tar.gz /usr/local
 ```
 
 
-将软件包解压
+### 将软件包解压
 ```shell
 tar -zxvf mysql-5.7.42-linux-glibc2.12-x86_64.tar.gz mysql
 ```
 
-创建数据存储文件
+### 创建数据存储文件
 ```shell
 mkdir /usr/local/mysql/data
 ```
