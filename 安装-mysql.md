@@ -12,7 +12,7 @@
 
 ## 开始安装
 
-### 下载完成后将安装包上传到服务器根目录
+### 将下载的安装包上传到服务器根目录
 
 ```shell
 ls /
@@ -36,19 +36,19 @@ tar -zxvf mysql-5.7.42-linux-glibc2.12-x86_64.tar.gz mysql
 mkdir /usr/local/mysql/data
 ```
 
-#### 创建mysql用户组和用户（初始化mysql用到）
+创建mysql用户组和用户（初始化mysql用到）
 ```shell
 groupadd mysql
 useradd -g mysql mysql
 ```
 
 
-#### 将存储文件的用户和用户组设置为新建的mysql
+将存储文件的用户和用户组设置为新建的mysql
 ```shell
 chown -R mysql:mysql /usr/local/mysql
 ```
 
-#### 创建配置文件 /etc/my.cnf
+创建配置文件 /etc/my.cnf
 ```shell
 vim /etc/my.cnf
 ```
