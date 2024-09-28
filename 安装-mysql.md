@@ -1,10 +1,7 @@
 ### 下载 mysql
 * [官网下载](https://downloads.mysql.com/archives/community)
-![image](https://github.com/user-attachments/assets/8cec7bb4-1e34-47ce-af38-51b9a0a0de58)
 
-<!--
-![image](https://github.com/user-attachments/assets/e16f91ba-5b10-461a-9e60-4e065207cab2)
--->
+![image](https://github.com/user-attachments/assets/8cec7bb4-1e34-47ce-af38-51b9a0a0de58)
 
 
 * [百度网盘下载](https://pan.baidu.com/s/1CmM73YXR2TS5K7av216jGQ?pwd=rrvj)
