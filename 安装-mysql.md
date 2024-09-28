@@ -83,7 +83,7 @@ cd /usr/local/mysql/bin/
 ./mysqld --defaults-file=/etc/my.cnf --basedir=/usr/local/mysql/ --datadir=/usr/local/mysql/data/ --user=mysql --initialize
 ```
 
-将 mysql 添加为服务
+将 mysql 添加为系统服务
 ```shell
 cp /usr/local/mysql/support-files/mysql.server /etc/init.d/mysql
 cp /usr/local/mysql/bin/mysql /bin/mysql
