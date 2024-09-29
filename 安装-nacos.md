@@ -38,12 +38,12 @@ cat /usr/local/nacos/logs/start.out
 # Nacos started successfully in stand alone mode. use embedded storage 
 ```
 
-开放 web 控制台访问端口 8848
+放行web端控制台端口：8848
 ```shell
 firewall-cmd --zone=public --add-port=端口/tcp --permanent
+firewall-cmd --reload
 ```
 
-### 登录控制台
-
+### 登录 web  控制台
 控制台地址：ip:8848/nacos  
 用户名/密码： nacos/nacos
