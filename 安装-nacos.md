@@ -1,3 +1,6 @@
+### 前置条件
+nacos 依赖 java 环境来运行，需要先安装jdk1.8+
+
 ### 下载 nacos 2.2.0
 * [官网下载](https://nacos.io/download/nacos-server)
 * [github下载](https://github.com/alibaba/nacos/releases/tag/2.2.0)
