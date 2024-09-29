@@ -43,7 +43,7 @@ cat /usr/local/nacos/logs/start.out
 firewall-cmd --zone=public --add-port=端口/tcp --permanent
 ```
 
-登录控制台
+### 登录控制台
 
 访问地址为：ip:8848/nacos  
 用户名/密码： nacos/nacos
