@@ -1,5 +1,39 @@
 ### 下载 nacos 2.2.0
-* [官网下载](https://github.com/alibaba/nacos/releases/tag/2.2.0)
+* [官网下载](https://nacos.io/download/nacos-server)
+* [github下载](https://github.com/alibaba/nacos/releases/tag/2.2.0)
+* [百度网盘下载](https://pan.baidu.com/s/1HrCJZXz9YjMo_VN8z1ZROw?pwd=mr79)
 
 ### 开始安装
 将下载的安装包上传到服务器根目录
+```shell
+ls /
+# nacos-server-2.2.0.tar.gz bin  boot  dev  etc  home  lib  lib64  media  mnt ...
+```
+
+将安装包移动到 /usr/local 目录下
+```shell
+mv /nacos-server-2.2.0.tar.gz /usr/local
+```
+
+将安装包解压
+```shell
+# 进入 /usr/local
+cd /usr/local
+
+# 开始解压
+tar -zxvf nacos-server-2.2.0.tar.gz
+```
+
+运行 nacos
+```shell
+cd nacos/bin
+sh startup.sh -m standalone
+```
+
+验证是否安装成功
+```shell
+cat /usr/local/nacos/logs/start.out
+
+# 打印内容中包含如下内容表示启动成功
+# Nacos started successfully in stand alone mode. use embedded storage 
+```
