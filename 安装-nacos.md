@@ -1,4 +1,4 @@
-### 前置条件
+### 前提条件
 nacos 依赖 java 环境来运行，需要先安装[jdk](https://github.com/xiexianbao/kuge-mall/wiki/%E5%AE%89%E8%A3%85-jdk1.8)
 
 ### 下载 nacos 2.2.0
