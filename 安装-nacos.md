@@ -42,7 +42,7 @@ cat nacos/logs/start.out
 
 放行web端控制台端口：8848
 ```shell
-firewall-cmd --zone=public --add-port=端口/tcp --permanent
+firewall-cmd --zone=public --add-port=8848/tcp --permanent
 firewall-cmd --reload
 ```
 
