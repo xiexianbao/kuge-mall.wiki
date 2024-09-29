@@ -49,3 +49,4 @@ firewall-cmd --reload
 ### 登录 web  控制台
 控制台地址：ip:8848/nacos  
 用户名/密码： nacos/nacos
+![image](https://github.com/user-attachments/assets/09f45d61-1d33-4302-b465-223e66fc7b4e)
