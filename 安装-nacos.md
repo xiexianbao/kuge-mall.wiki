@@ -29,13 +29,12 @@ tar -zxvf nacos-server-2.2.0.tar.gz
 
 运行 nacos
 ```shell
-cd nacos/bin
-sh startup.sh -m standalone
+sh nacos/bin/startup.sh -m standalone
 ```
 
 验证是否安装成功
 ```shell
-cat /usr/local/nacos/logs/start.out
+cat nacos/logs/start.out
 
 # 打印内容中包含如下内容表示启动成功
 # Nacos started successfully in stand alone mode. use embedded storage 
