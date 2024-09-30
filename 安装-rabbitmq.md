@@ -9,5 +9,11 @@ rabbitmq 依赖 erlang 环境来运行，需要先erlang
 
 ```shell
 ls /
-# mysql-5.7.42-linux-glibc2.12-x86_64.tar.gz erlang-23.2.3-1.el7.x86_64.rpm bin  boot  dev  etc  home  lib  lib64  media  mnt ...
+# rabbitmq-server-3.8.11-1.el7.noarch.rpm erlang-23.2.3-1.el7.x86_64.rpm bin  boot  dev  etc  home  lib  lib64  media  mnt ...
+```
+
+将安装包移动到 /usr/local 目录下
+```shell
+mv /rabbitmq-server-3.8.11-1.el7.noarch.rpm /usr/local
+mv /erlang-23.2.3-1.el7.x86_64.rpm /usr/local
 ```
