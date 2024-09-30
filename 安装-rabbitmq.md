@@ -42,12 +42,12 @@ rpm -Uvh rabbitmq-server-3.8.11-1.el7.noarch.rpm
 yum install -y rabbitmq-server
 ```
 
-# 启动服务
+启动服务
 ```shell
 systemctl start rabbitmq-server
 ```
 
-# 启动 web 管理端
+启动 web 管理端
 ```shell
 rabbitmq-plugins enable rabbitmq_management
 ```
