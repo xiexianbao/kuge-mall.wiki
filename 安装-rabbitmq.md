@@ -1,5 +1,5 @@
 ### 前提条件
-rabbitmq 依赖 erlang 环境来运行，需要先erlang
+rabbitmq 依赖 erlang 环境来运行，需要先安装 erlang
 
 ### 下载安装包
 * [rabbitmq下载地址](https://pan.baidu.com/s/1Wh0HIP0cfwleI6UgS4SpKw?pwd=ul1g)
@@ -53,7 +53,7 @@ systemctl start rabbitmq-server
 rabbitmq-plugins enable rabbitmq_management
 ```
 
-开启 web 管理端访问端口
+放行 web 控制台端口
 ```shell
 firewall-cmd --zone=public --add-port=15672/tcp --permanent
 firewall-cmd --reload
