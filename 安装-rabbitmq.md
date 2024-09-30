@@ -58,6 +58,7 @@ rabbitmq-plugins enable rabbitmq_management
 firewall-cmd --zone=public --add-port=15672/tcp --permanent
 firewall-cmd --reload
 ```
-登录 web 控制台
-控制台地址：服务器ip:15672  
+登录 web 控制台  
+控制台地址：服务器ip:15672
+
 ![image](https://github.com/user-attachments/assets/7f25fc45-d122-4562-95ca-b5f1f3440c04)
