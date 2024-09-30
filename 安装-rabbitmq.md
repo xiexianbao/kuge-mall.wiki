@@ -17,3 +17,40 @@ ls /
 mv /rabbitmq-server-3.8.11-1.el7.noarch.rpm /usr/local
 mv /erlang-23.2.3-1.el7.x86_64.rpm /usr/local
 ```
+
+安装 erlang
+```shell
+# 进入 /usr/local
+cd /usr/local
+
+# 解压
+rpm -Uvh erlang-23.2.3-1.el7.x86_64.rpm
+
+# 安装
+yum install -y erlang
+```
+
+安装 rabbitmq
+```shell
+# 进入 /usr/local
+cd /usr/local
+
+# 先安装 socat
+yum install -y socat
+
+# 解压
+rpm -Uvh rabbitmq-server-3.8.11-1.el7.noarch.rpm
+
+# 安装
+yum install -y rabbitmq-server
+```
+
+# 启动服务
+```shell
+systemctl start rabbitmq-server
+```
+
+# 启动 web 管理端
+```shell
+rabbitmq-plugins enable rabbitmq_management
+```
