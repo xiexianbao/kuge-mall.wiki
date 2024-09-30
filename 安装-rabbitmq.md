@@ -32,9 +32,6 @@ yum install -y erlang
 
 安装 rabbitmq
 ```shell
-# 进入 /usr/local
-cd /usr/local
-
 # 先安装 socat
 yum install -y socat
 
