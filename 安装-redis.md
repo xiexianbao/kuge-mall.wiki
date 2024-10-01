@@ -28,7 +28,7 @@ tar -zxvf redis-7.4.0.tar.gz
 mv redis-7.4.0 redis
 ```
 
-编译安装
+编译
 ```shell
 # 进入 redis 目录
 cd redis
