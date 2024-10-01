@@ -1,1 +1,28 @@
-安装 redis
+### 下载 redis 7.4.0
+* [官网下载](https://github.com/redis/redis/releases/tag/7.4.0)
+
+### 开始安装
+
+将下载的安装包上传到服务器根目录
+
+```shell
+ls /
+# redis-7.4.0.tar.gz bin  boot  dev  etc  home  lib  lib64  media  mnt ...
+```
+
+将安装包移动到 /usr/local 目录下
+```shell
+mv /redis-7.4.0.tar.gz /usr/local
+```
+
+将安装包解压
+```shell
+# 进入 /usr/local
+cd /usr/local
+
+# 开始解压
+tar -zxvf redis-7.4.0.tar.gz
+
+# 将解压出来的文件重名为 redis
+mv mv redis-7.4.0 redis
+```
