@@ -60,3 +60,9 @@ daemonize yes # 后台运行 redis
 # 出现如下内容代表连接成功
 # 127.0.0.1:6379> 
 ```
+
+将 redis 常用命令添加至 /usr/bin 目录，以便直接使用
+```shell
+cp /usr/local/redis/bin/redis-server /usr/bin/redis-server
+cp /usr/local/redis/bin/redis-cli /usr/bin/redis-cli
+```
