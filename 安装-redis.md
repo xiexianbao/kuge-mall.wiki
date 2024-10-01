@@ -27,7 +27,7 @@ tar -zxvf redis-7.4.0.tar.gz
 mv redis-7.4.0 redis
 ```
 
-编译
+编译安装
 ```shell
 # 进入 redis 目录
 cd redis
@@ -40,4 +40,10 @@ make
 
 # 安装 redis
 make PREFIX=/usr/local/redis install
+```
+
+运行
+```shell
+# 运行
+/usr/local/redis/src/redis-server /usr/local/redis/redis.conf
 ```
