@@ -1,5 +1,6 @@
 ### 下载 redis 7.4.0
-* [官网下载](https://github.com/redis/redis/releases/tag/7.4.0)
+* [github下载](https://github.com/redis/redis/releases/tag/7.4.0)
+* [百度网盘下载](https://pan.baidu.com/s/1X-tECetuW0qzIl2vFsRVcA?pwd=z90z)
 
 ### 开始安装
 
