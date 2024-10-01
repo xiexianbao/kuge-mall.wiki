@@ -44,6 +44,12 @@ make PREFIX=/usr/local/redis install
 
 运行
 ```shell
+# 编辑配置文件
+vim redis.conf
+
+# 将 daemonize 改为 yes，即后台运行 redis
+daemonize yes
+
 # 运行
 /usr/local/redis/src/redis-server /usr/local/redis/redis.conf
 ```
