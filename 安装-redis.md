@@ -24,5 +24,20 @@ cd /usr/local
 tar -zxvf redis-7.4.0.tar.gz
 
 # 将解压出来的文件重名为 redis
-mv mv redis-7.4.0 redis
+mv redis-7.4.0 redis
+```
+
+编译
+```shell
+# 进入 redis 目录
+cd redis
+
+# 编译
+make
+
+# 安装 gcc
+yum install gcc-c++
+
+# 安装 redis
+make PREFIX=/usr/local/redis install
 ```
