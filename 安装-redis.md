@@ -52,4 +52,9 @@ daemonize yes
 
 # 运行
 /usr/local/redis/src/redis-server /usr/local/redis/redis.conf
+
+# 连接
+/usr/local/redis/src/redis-cli
+# 出现如下内容代表连接成功
+# 127.0.0.1:6379> 
 ```
