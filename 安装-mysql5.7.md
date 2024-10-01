@@ -1,12 +1,6 @@
 ### 下载 mysql 5.7.42
 * [官网下载](https://downloads.mysql.com/archives/community)
-![image](https://github.com/user-attachments/assets/8cec7bb4-1e34-47ce-af38-51b9a0a0de58)
-
-
 * [百度网盘下载](https://pan.baidu.com/s/1CmM73YXR2TS5K7av216jGQ?pwd=rrvj)
-<!--
-![image](https://github.com/user-attachments/assets/43b4cea9-6a11-4841-bb6e-3ddd59060269)
--->
 
 ### 开始安装
 
