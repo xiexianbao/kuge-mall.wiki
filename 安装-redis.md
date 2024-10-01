@@ -52,14 +52,10 @@ daemonize yes # 后台运行 redis
 
 运行
 ```shell
-# 将配置文件的 daemonize 改为 yes，后台运行 redis
-vim redis.conf
-daemonize yes
-
-# 运行
+# 启动服务
 /usr/local/redis/src/redis-server /usr/local/redis/redis.conf
 
-# 连接
+# 本地连接
 /usr/local/redis/src/redis-cli
 # 出现如下内容代表连接成功
 # 127.0.0.1:6379> 
