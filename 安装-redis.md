@@ -32,11 +32,11 @@ mv redis-7.4.0 redis
 # 进入 redis 目录
 cd redis
 
-# 编译
-make
-
 # 安装 gcc
 yum install gcc-c++
+
+# 编译 redis
+make
 
 # 安装 redis
 make PREFIX=/usr/local/redis install
