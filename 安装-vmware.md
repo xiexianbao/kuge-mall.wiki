@@ -10,7 +10,7 @@
 
 ![2](https://github.com/user-attachments/assets/52f6725e-fc2d-440f-9201-3b74c5c508af)
 
-3、 点击更改，更改默认安装模块
+3、 点击更改，更改默认安装路径
 
 ![3](https://github.com/user-attachments/assets/d401127e-d99c-44d4-af75-afc28372f0c7)
 
