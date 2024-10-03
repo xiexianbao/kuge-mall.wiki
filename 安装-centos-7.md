@@ -18,7 +18,7 @@
 ![3](https://github.com/user-attachments/assets/731d0075-e87d-455f-9d65-12dc120cee3b)
 
 
-4、选择“安装程序光盘映像文件”，从文件系统中选择下载的centos镜像文件，点击“下一步”
+4、选择“安装程序光盘映像文件”，从文件系统中选择下载好的centos镜像文件，点击“下一步”
 
 ![4](https://github.com/user-attachments/assets/6645472a-7e3d-4559-8974-e7fb7b837b4e)
 
