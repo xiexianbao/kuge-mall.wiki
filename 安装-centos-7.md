@@ -63,4 +63,57 @@
 
 ![14](https://github.com/user-attachments/assets/c3d52ab0-9657-4091-b051-b746e3d405ce)
 
+15、选择“Install CentOS 7”
 
+![15](https://github.com/user-attachments/assets/45018636-dece-4d7e-9578-75a4f2fcb51d)
+
+16、选择“中文”语言
+
+![16](https://github.com/user-attachments/assets/c6efe46b-7e8e-4bc9-b907-803c3e49c7ee)
+
+17、点击“安装位置”
+
+![17](https://github.com/user-attachments/assets/0057f2b7-432f-4c00-b229-4eccb0ec865f)
+
+18、点击“完成”
+
+![18](https://github.com/user-attachments/assets/41c17d17-bcfe-441b-9ae7-a347e9e3361c)
+
+19、点击“网络和主机名”
+
+![19](https://github.com/user-attachments/assets/41473307-95c5-4403-92d6-af6800d06c01)
+
+20、“打开”以太网，点击“完成”
+
+![20](https://github.com/user-attachments/assets/89147861-8f71-4cfb-8dad-89eeb6514f0d)
+
+21、点击“开始安装”
+
+![21](https://github.com/user-attachments/assets/b072e27e-d4d0-436f-8eda-4c7b6536832f)
+
+22、点击“ROOT密码”
+
+![22](https://github.com/user-attachments/assets/4a3e87ae-9ecb-4dce-bb4c-bb5353ab30f1)
+
+23、输入密码，点击“完成”
+
+![23](https://github.com/user-attachments/assets/9857247b-0602-40e2-85da-726c8434dcd4)
+
+24、安装中
+
+![24](https://github.com/user-attachments/assets/7b4f8586-e182-477a-b4f2-6b34a9834af0)
+
+25、安装完成，点击“重启”
+
+![25](https://github.com/user-attachments/assets/4b3fb637-e1ca-4f52-b66a-eaa4386847e9)
+
+26、启动成功，进入命令行界面
+
+![26](https://github.com/user-attachments/assets/5dd8e276-b84f-4466-995d-b0b7c62e6763)
+
+27、输入root用户名和密码，成功进入系统
+
+![27](https://github.com/user-attachments/assets/a83813ce-084f-426d-8075-d581df3b3451)
+
+
+close~~~
