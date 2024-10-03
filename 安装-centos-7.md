@@ -62,7 +62,7 @@
 
 ![14](https://github.com/user-attachments/assets/c3d52ab0-9657-4091-b051-b746e3d405ce)
 
-15、选择“Install CentOS 7”
+15、选择“Install CentOS 7”，按回车
 
 ![15](https://github.com/user-attachments/assets/45018636-dece-4d7e-9578-75a4f2fcb51d)
 
