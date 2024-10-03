@@ -67,7 +67,7 @@
 
 ![15](https://github.com/user-attachments/assets/45018636-dece-4d7e-9578-75a4f2fcb51d)
 
-16、选择“中文”语言
+16、选择“中文”语言，点击“继续”
 
 ![16](https://github.com/user-attachments/assets/c6efe46b-7e8e-4bc9-b907-803c3e49c7ee)
 
