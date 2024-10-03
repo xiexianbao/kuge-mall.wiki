@@ -1,5 +1,5 @@
 ### 下载 vmware 15
-* [百度网盘下载](https://pan.baidu.com/s/1CmM73YXR2TS5K7av216jGQ?pwd=rrvj)
+* [百度网盘下载](https://pan.baidu.com/s/1J7v5MV_P_KiWKM3iVNLM4Q?pwd=vy1h)
 
 ### 开始安装
 1、点击“下一步”
