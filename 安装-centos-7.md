@@ -35,6 +35,7 @@
 ![7](https://github.com/user-attachments/assets/ec07227a-902f-4d77-b8f0-976df84afa66)
 
 8、选择“使用网络地址转换”，然后点击“下一步”
+
 ![8](https://github.com/user-attachments/assets/2a559311-e031-4ccd-9030-31f4db21eb08)
 
 9、选择“LSI Logic(L)”，然后点击“下一步”
