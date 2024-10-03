@@ -8,3 +8,7 @@
 1、点击“创建虚拟机”
 
 ![1](https://github.com/user-attachments/assets/d235bca5-fd54-4c3f-8be8-dbf2a4eb1ac5)
+
+2、选择“自定义（高级）”选项，点击“下一步”
+
+![2](https://github.com/user-attachments/assets/525c754b-4bf9-455f-ac0c-b0df9c6c367e)
