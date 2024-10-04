@@ -69,7 +69,7 @@ rabbitmqctl add_user admin admin
 rabbitmqctl set_user_tags admin administrator
 ```
 
-登录 web 控制台  
+通过 admin 账号登录 web 控制台  
 控制台地址：服务器ip:15672
 
 ![image](https://github.com/user-attachments/assets/7f25fc45-d122-4562-95ca-b5f1f3440c04)
