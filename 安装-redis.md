@@ -80,6 +80,9 @@ firewall-cmd --reload
 ```
 
 远程连接
+
 ![redis连接](https://github.com/user-attachments/assets/1d41cab3-16a1-4c43-a1ba-f327a97a03b4)
+
 连接成功
+
 ![image](https://github.com/user-attachments/assets/8e0e057d-d794-4c91-842d-50621c1735c3)
