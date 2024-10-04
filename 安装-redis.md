@@ -48,7 +48,7 @@ make PREFIX=/usr/local/redis install
 # 1、编辑配置文件
 vim redis.conf
 
-# 2、将 daemonize 设置为 yes，让 redis 后台运行
+# 2、使 redis 后台运行，将 daemonize 设置为 yes
 daemonize yes
 
 # 3、允许远程连接，将 protected-mode 设置为 no，注释掉 bind 127.0.0.1
