@@ -27,7 +27,7 @@
 
 ![6](https://github.com/user-attachments/assets/417ca35c-ad9c-48b1-be7b-3dfda8e4fa03)
 
-7、点击“Install”
+7、点击“Finish”
 
 ![7](https://github.com/user-attachments/assets/d69f9690-2965-4f13-9569-0056da99ba7e)
 
