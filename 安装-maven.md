@@ -3,7 +3,7 @@
 * [百度网盘下载](https://pan.baidu.com/s/1RcFoOia94fFpELqnL1yW8A?pwd=uvx0)
 
 ### 开始安装
-将 maven 安装在 C 盘之外的位置，例如 D 盘
+将 maven 安装在除 C 盘之外的位置，例如 D 盘
 
 1、将安装包解压到 D 盘根目录
 
