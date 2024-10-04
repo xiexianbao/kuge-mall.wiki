@@ -38,10 +38,10 @@
 
 ### 安装 nodejs
 ```shell
-# 安装 v20.8.0 版 nodejs
+# 安装 nodejs-20.8.0
 nvm install 20.8.0
 
-# 使用 v20.8.0 版 nodejs
+# 使用 nodejs-20.8.0
 nvm use 20.8.0
 
 # 启用 pnpm
