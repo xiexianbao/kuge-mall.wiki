@@ -58,6 +58,17 @@ rabbitmq-plugins enable rabbitmq_management
 firewall-cmd --zone=public --add-port=15672/tcp --permanent
 firewall-cmd --reload
 ```
+
+添加 admin 账号
+
+```shell
+# 添加 admin 账号（密码：admin）
+rabbitmqctl add_user admin admin
+
+# 将 admin 设置为超管
+rabbitmqctl set_user_tags admin administrator
+```
+
 登录 web 控制台  
 控制台地址：服务器ip:15672
 
