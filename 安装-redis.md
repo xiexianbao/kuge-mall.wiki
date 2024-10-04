@@ -56,7 +56,7 @@ protected-mode no
 # bind 127.0.0.1
 ```
 
-将 redis 命令添加至 /usr/bin 目录，以便直接使用
+将 redis 命令复制到 /usr/bin 目录，以便直接使用
 ```shell
 cp /usr/local/redis/bin/redis-server /usr/bin/redis-server
 cp /usr/local/redis/bin/redis-cli /usr/bin/redis-cli
@@ -73,7 +73,7 @@ redis-cli
 # 127.0.0.1:6379> 
 ```
 
-开放防火墙
+开放6379端口，以便可以远程连接
 ```shell
 firewall-cmd --permanent --zone=public --add-port=6379/tcp
 firewall-cmd --reload
