@@ -44,7 +44,7 @@ nvm install 20.8.0
 # 使用 v20.8.0
 nvm use 20.8.0
 
-# 设置 npm 镜像源
+# 设置阿里镜像源
 npm config set registry https://registry.npmmirror.com
 
 # 启用 pnpm
