@@ -43,5 +43,12 @@ nvm install 20.8.0
 
 # 使用 v20.8.0 版 nodejs
 nvm use 20.8.0
+
+# 启用 pnpm
+corepack enable pnpm
+
+# 验证
+node -v
+pnpm -v
 ```
 
