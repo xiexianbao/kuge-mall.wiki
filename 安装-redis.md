@@ -56,13 +56,19 @@ protected-mode no
 # bind 127.0.0.1
 ```
 
+将 redis 命令添加至 /usr/bin 目录，以便直接使用
+```shell
+cp /usr/local/redis/bin/redis-server /usr/bin/redis-server
+cp /usr/local/redis/bin/redis-cli /usr/bin/redis-cli
+```
+
 运行
 ```shell
 # 启动服务
-/usr/local/redis/src/redis-server /usr/local/redis/redis.conf
+redis-server /usr/local/redis/redis.conf
 
 # 本地连接
-/usr/local/redis/src/redis-cli
+redis-cli
 # 出现如下内容代表连接成功
 # 127.0.0.1:6379> 
 ```
@@ -71,10 +77,4 @@ protected-mode no
 ```shell
 firewall-cmd --permanent --zone=public --add-port=6379/tcp
 firewall-cmd --reload
-```
-
-将 redis 常用命令添加至 /usr/bin 目录，以便直接使用
-```shell
-cp /usr/local/redis/bin/redis-server /usr/bin/redis-server
-cp /usr/local/redis/bin/redis-cli /usr/bin/redis-cli
 ```
