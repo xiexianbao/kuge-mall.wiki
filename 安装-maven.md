@@ -3,13 +3,13 @@
 * [百度网盘下载](https://pan.baidu.com/s/1RcFoOia94fFpELqnL1yW8A?pwd=uvx0)
 
 ### 开始安装
-选择 maven 的安装位置，例如安装在D盘
+将 maven 安装在 C 盘之外的位置，例如 D 盘
 
-1、将安装包移动到D盘根目录，并将安装包解压到D盘根目录
+1、将安装包解压到 D 盘根目录
 
-2、在C盘之外创建 maven 的本地仓库目录 例如 D:\mavenRepository
+2、找到配置文件 settings.xml，进行配置
 
-3、设置 maven 镜像源为阿里镜像源
+3、配置阿里云镜像源，将如下配置添加到 `mirrors` 标签中
 ```shell
 <mirror>
   <id>alimaven</id>
@@ -19,7 +19,7 @@
 </mirror>
 ```
 
-4、设置本地仓库为步骤2新建的目录
+4、配置本地仓库目录，将如下配置添加到 `settings` 标签中
 ```shell
 <localRepository>D:\mavenRepository</localRepository>
 ```
