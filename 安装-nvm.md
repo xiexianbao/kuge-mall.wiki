@@ -36,5 +36,12 @@
 ![8](https://github.com/user-attachments/assets/4751d213-3373-4bcb-8d03-4a0b0a26c181)
 
 
+### 安装 nodejs
+```shell
+# 安装 v20.8.0 版 nodejs
+nvm install 20.8.0
 
+# 使用 v20.8.0 版 nodejs
+nvm use 20.8.0
+```
 
