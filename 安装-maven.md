@@ -25,15 +25,15 @@
 ```
 
 ### 设置环境变量
-1、添加“MAVEN_HOME”环境变量，值为 maven 的安装目录
+1、添加 “MAVEN_HOME” 环境变量，值为 maven 的安装目录
 
 ![1](https://github.com/user-attachments/assets/54288e4f-f731-4e5b-8c23-b2d7e396f4e2)
 
-2、“Path”环境变量添加值“%MAVEN_HOME%\bin”
+2、“Path” 环境变量添加值 “%MAVEN_HOME%\bin”
 
 ![2](https://github.com/user-attachments/assets/ddcf37c4-df84-45a7-bffb-45b3f155f782)
 
-3、输入“mvn -v”，显示版本信息代表设置成功
+3、输入 “mvn -v”，显示版本信息代表设置成功
 
 ![3](https://github.com/user-attachments/assets/d3525247-60b1-43c7-9055-dc5b486bd646)
 
