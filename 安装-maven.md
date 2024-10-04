@@ -9,7 +9,7 @@
 
 2、找到配置文件 settings.xml，进行修改
 
-3、配置阿里云镜像源，将如下配置添加到 `mirrors` 标签中
+3、配置阿里云镜像源，找到 `mirrors` 标签，添加如下内容
 ```shell
 <mirror>
   <id>alimaven</id>
@@ -19,7 +19,7 @@
 </mirror>
 ```
 
-4、配置本地仓库目录，将如下配置添加到 `settings` 标签中
+4、配置本地仓库目录，找到 `settings` 标签，添加如下内容
 ```shell
 <localRepository>D:\mavenRepository</localRepository>
 ```
